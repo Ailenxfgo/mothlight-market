@@ -1,5 +1,9 @@
 # Mothlight Market
 
+[![make.fun competition](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/ailenxfgo/mothlight-market/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/ailenxfgo/mothlight-market/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+
 A short, original point and click tale for the make.fun
 "Make the best point and click game" competition.
 
